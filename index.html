@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Randomizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Food Randomizer</h1>
+            <p>Can't decide what to eat? Let us help!</p>
+        </header>
+
+        <main>
+            <!-- Initial Action Button -->
+            <div class="actions" id="initialActions">
+                <button id="randomizeBtn" class="btn-primary">Find Me Food</button>
+            </div>
+
+            <!-- Food Result Card -->
+            <div class="result-card" id="resultCard" style="display: none;">
+                <div class="food-media">
+                    <img id="foodImage" src="" alt="Food" loading="lazy">
+                </div>
+                <div class="food-info">
+                    <h2 id="foodName"></h2>
+                    <div class="food-details">
+                        <span class="tag cuisine" id="foodCuisine"></span>
+                        <span class="tag diet" id="foodDiet"></span>
+                        <span class="tag price" id="foodPrice"></span>
+                    </div>
+                    <div class="food-locations" id="foodLocations"></div>
+                </div>
+            </div>
+
+            <!-- Action Buttons Below Result Card -->
+            <div class="card-actions hidden" id="cardActions">
+                <button id="findAnotherBtn" class="btn-primary">Find Me Food</button>
+                <button id="searchFoodBtn" class="btn-secondary" disabled>Search It</button>
+            </div>
+
+            <!-- Filter Section -->
+            <div class="filters" id="filtersSection">
+                <h3>Filters</h3>
+                <div class="filter-group">
+                    <label>Cuisine:</label>
+                    <div class="checkbox-group" id="cuisineFilters"></div>
+                </div>
+                <div class="filter-group">
+                    <label>Diet:</label>
+                    <div class="checkbox-group" id="dietFilters"></div>
+                </div>
+                <div class="filter-group">
+                    <label>Price Range:</label>
+                    <div class="checkbox-group" id="priceFilters"></div>
+                </div>
+                <div class="filter-group">
+                    <label>Location:</label>
+                    <div class="checkbox-group" id="locationFilters"></div>
+                </div>
+                <button id="clearFilters" class="btn-secondary">Clear Filters</button>
+            </div>
+        </main>
+
+        <footer>
+            <p>Made by <a href="https://github.com/drowsyfella" target="_blank" rel="noopener noreferrer">Antonio Kendrick</a> using Windsurf AI</p>
+        </footer>
+    </div>
+
+    <script src="foodData.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
